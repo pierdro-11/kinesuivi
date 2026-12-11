@@ -173,6 +173,18 @@ h1 span { color: var(--gold-500); display: block; }
   display: flex; align-items: center; justify-content: center; flex-shrink: 0;
 }
 .ck svg { width: 9px; height: 9px; stroke: var(--gold-400); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.month { margin: 0.25rem 0 1.75rem; }
+.month-t {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--gold-400); margin-bottom: 0.4rem;
+}
+.month-row {
+  display: grid; grid-template-columns: 112px 1fr; gap: 1rem; padding: 12px 0;
+  border-top: 1px solid rgba(246, 244, 239, 0.12);
+}
+.month-row:last-child { border-bottom: 1px solid rgba(246, 244, 239, 0.12); }
+.month-when { font-size: 13px; font-weight: 700; color: var(--offwhite); }
+.month-what { font-size: 14px; line-height: 1.55; color: rgba(246, 244, 239, 0.8); }
 .price-cta {
   display: block; width: 100%; text-align: center;
   font-family: var(--font-display); font-weight: 800; text-transform: uppercase;
@@ -423,13 +435,15 @@ h1 span { color: var(--gold-500); display: block; }
       <h2>UN PRIX, TOUT INCLUS.</h2>
       <div class="kicker-rule"></div>
       <div class="price-num">119€</div>
-      <div class="price-per">par mois · sans engagement</div>
-      <div class="price-line"><div class="ck"><svg viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg></div>Bilan de départ en visio, offert</div>
-      <div class="price-line"><div class="ck"><svg viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg></div>Programme personnalisé sur app</div>
-      <div class="price-line"><div class="ck"><svg viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg></div>Vidéos d'exécution incluses</div>
-      <div class="price-line"><div class="ck"><svg viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg></div>Suivi par message</div>
-      <div class="price-line"><div class="ck"><svg viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg></div>Réévaluation mensuelle</div>
-      <div class="price-line"><div class="ck"><svg viewBox="0 0 10 10"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg></div>Sans engagement</div>
+      <div class="price-per">par mois · sans engagement · moins de 4&nbsp;€ par jour</div>
+      <div class="month">
+        <div class="month-t">Ton mois avec moi</div>
+        <div class="month-row"><div class="month-when">Avant de payer</div><div class="month-what">Le bilan en visio, offert. Tu ne démarres que si le suivi te correspond.</div></div>
+        <div class="month-row"><div class="month-when">Semaine 1</div><div class="month-what">Ton programme sur l'app, construit pour ta blessure et ton sport, avec la vidéo de chaque exercice.</div></div>
+        <div class="month-row"><div class="month-when">Chaque semaine</div><div class="month-what">Tu m'envoies tes retours, j'ajuste les exercices et les charges.</div></div>
+        <div class="month-row"><div class="month-when">Entre deux séances</div><div class="month-what">Une question, un doute, une douleur qui change, tu m'écris et je te réponds.</div></div>
+        <div class="month-row"><div class="month-when">Fin du mois</div><div class="month-what">On fait le point sur tes progrès et tu reçois ton programme du mois suivant. Tu continues ou tu arrêtes, sans frais.</div></div>
+      </div>
       <a href="https://tally.so/r/4a2x1A" class="price-cta">Je réserve mon bilan gratuit →</a>
       <div class="price-note">10 suivis maximum en même temps · Tu ne paies que si tu démarres</div>
     </div>
